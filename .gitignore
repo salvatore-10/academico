@@ -1,0 +1,8 @@
+.env
+academico.sql
+.venv/
+.venv_jwt/
+venv/
+__pycache__/
+*.pyc
+*.rar
